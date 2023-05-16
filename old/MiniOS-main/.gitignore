@@ -1,0 +1,5 @@
+.vscode
+log.bochsrc.disk
+*.img
+bin/
+build/

@@ -1,0 +1,965 @@
+
+舍弃的输入节
+
+ .group         0x0000000000000000        0x8 build/main.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/main.o
+ .group         0x0000000000000000        0x8 build/init.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/init.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/init.o
+ .group         0x0000000000000000        0x8 build/interrupt.o
+ .group         0x0000000000000000        0x8 build/interrupt.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/interrupt.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/interrupt.o
+ .group         0x0000000000000000        0x8 build/timer.o
+ .group         0x0000000000000000        0x8 build/timer.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/timer.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/timer.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/timer.o
+ .group         0x0000000000000000        0x8 build/debug.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/debug.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/debug.o
+ .group         0x0000000000000000        0x8 build/string.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/string.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/string.o
+ .group         0x0000000000000000        0x8 build/memory.o
+ .group         0x0000000000000000        0x8 build/memory.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/memory.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/memory.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/memory.o
+ .group         0x0000000000000000        0x8 build/bitmap.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/bitmap.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/bitmap.o
+ .group         0x0000000000000000        0x8 build/thread.o
+ .group         0x0000000000000000        0x8 build/thread.o
+ .group         0x0000000000000000        0x8 build/thread.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/thread.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/thread.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/thread.o
+ .group         0x0000000000000000        0x8 build/list.o
+ .group         0x0000000000000000        0x8 build/list.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/list.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/list.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/list.o
+ .group         0x0000000000000000        0x8 build/sync.o
+ .group         0x0000000000000000        0x8 build/sync.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/sync.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/sync.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/sync.o
+ .group         0x0000000000000000        0x8 build/console.o
+ .group         0x0000000000000000        0x8 build/console.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/console.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/console.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/console.o
+ .group         0x0000000000000000        0x8 build/keyboard.o
+ .group         0x0000000000000000        0x8 build/keyboard.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/keyboard.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/keyboard.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/keyboard.o
+ .group         0x0000000000000000        0x8 build/ioqueue.o
+ .group         0x0000000000000000        0x8 build/ioqueue.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/ioqueue.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/ioqueue.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/ioqueue.o
+ .group         0x0000000000000000        0x8 build/tss.o
+ .group         0x0000000000000000        0x8 build/tss.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/tss.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/tss.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/tss.o
+ .group         0x0000000000000000        0x8 build/process.o
+ .group         0x0000000000000000        0x8 build/process.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/process.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/process.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/process.o
+ .group         0x0000000000000000        0x8 build/syscall-init.o
+ .group         0x0000000000000000        0x8 build/syscall-init.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/syscall-init.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/syscall-init.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/syscall-init.o
+ .group         0x0000000000000000        0x8 build/syscall.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/syscall.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/syscall.o
+ .group         0x0000000000000000        0x8 build/stdio.o
+ .group         0x0000000000000000        0x8 build/stdio.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/stdio.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/stdio.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/stdio.o
+ .group         0x0000000000000000        0x8 build/stdio-kernel.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/stdio-kernel.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/stdio-kernel.o
+ .group         0x0000000000000000        0x8 build/ide.o
+ .group         0x0000000000000000        0x8 build/ide.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/ide.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/ide.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/ide.o
+ .group         0x0000000000000000        0x8 build/fs.o
+ .group         0x0000000000000000        0x8 build/fs.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/fs.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/fs.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/fs.o
+ .group         0x0000000000000000        0x8 build/inode.o
+ .group         0x0000000000000000        0x8 build/inode.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/inode.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/inode.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/inode.o
+ .group         0x0000000000000000        0x8 build/file.o
+ .group         0x0000000000000000        0x8 build/file.o
+ .group         0x0000000000000000        0x8 build/file.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/file.o
+ .text.__x86.get_pc_thunk.dx
+                0x0000000000000000        0x4 build/file.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/file.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/file.o
+ .group         0x0000000000000000        0x8 build/dir.o
+ .group         0x0000000000000000        0x8 build/dir.o
+ .text.__x86.get_pc_thunk.ax
+                0x0000000000000000        0x4 build/dir.o
+ .text.__x86.get_pc_thunk.bx
+                0x0000000000000000        0x4 build/dir.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 build/dir.o
+
+内存配置
+
+名称           来源             长度             属性
+*default*        0x0000000000000000 0xffffffffffffffff
+
+链结器命令稿和内存映射
+
+段 .text 的地址设置为 0xc0001500
+LOAD build/main.o
+LOAD build/init.o
+LOAD build/interrupt.o
+LOAD build/timer.o
+LOAD build/kernel.o
+LOAD build/print.o
+LOAD build/switch.o
+LOAD build/debug.o
+LOAD build/string.o
+LOAD build/memory.o
+LOAD build/bitmap.o
+LOAD build/thread.o
+LOAD build/list.o
+LOAD build/sync.o
+LOAD build/console.o
+LOAD build/keyboard.o
+LOAD build/ioqueue.o
+LOAD build/tss.o
+LOAD build/process.o
+LOAD build/syscall-init.o
+LOAD build/syscall.o
+LOAD build/stdio.o
+LOAD build/stdio-kernel.o
+LOAD build/ide.o
+LOAD build/fs.o
+LOAD build/inode.o
+LOAD build/file.o
+LOAD build/dir.o
+                [!provide]                        PROVIDE (__executable_start = SEGMENT_START ("text-segment", 0x8048000))
+                0x00000000080480d4                . = (SEGMENT_START ("text-segment", 0x8048000) + SIZEOF_HEADERS)
+
+.interp
+ *(.interp)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.hash
+ *(.hash)
+
+.gnu.hash
+ *(.gnu.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.dyn        0x00000000080480d4        0x0
+ *(.rel.init)
+ *(.rel.text .rel.text.* .rel.gnu.linkonce.t.*)
+ *(.rel.fini)
+ *(.rel.rodata .rel.rodata.* .rel.gnu.linkonce.r.*)
+ *(.rel.data.rel.ro .rel.data.rel.ro.* .rel.gnu.linkonce.d.rel.ro.*)
+ *(.rel.data .rel.data.* .rel.gnu.linkonce.d.*)
+ *(.rel.tdata .rel.tdata.* .rel.gnu.linkonce.td.*)
+ *(.rel.tbss .rel.tbss.* .rel.gnu.linkonce.tb.*)
+ *(.rel.ctors)
+ *(.rel.dtors)
+ *(.rel.got)
+ .rel.got       0x00000000080480d4        0x0 build/main.o
+ *(.rel.bss .rel.bss.* .rel.gnu.linkonce.b.*)
+ *(.rel.ifunc)
+
+.rel.plt        0x00000000080480d4        0x0
+ *(.rel.plt)
+                [!provide]                        PROVIDE (__rel_iplt_start = .)
+ *(.rel.iplt)
+ .rel.iplt      0x00000000080480d4        0x0 build/main.o
+                [!provide]                        PROVIDE (__rel_iplt_end = .)
+
+.relr.dyn
+ *(.relr.dyn)
+                0x0000000008049000                . = ALIGN (CONSTANT (MAXPAGESIZE))
+
+.init
+ *(SORT_NONE(.init))
+
+.plt            0x0000000008049000        0x0
+ *(.plt)
+ *(.iplt)
+ .iplt          0x0000000008049000        0x0 build/main.o
+
+.plt.got
+ *(.plt.got)
+
+.plt.sec
+ *(.plt.sec)
+
+.text           0x00000000c0001500     0xaf80
+ *(.text.unlikely .text.*_unlikely .text.unlikely.*)
+ *(.text.exit .text.exit.*)
+ *(.text.startup .text.startup.*)
+ *(.text.hot .text.hot.*)
+ *(SORT_BY_NAME(.text.sorted.*))
+ *(.text .stub .text.* .gnu.linkonce.t.*)
+ .text          0x00000000c0001500      0x2c3 build/main.o
+                0x00000000c0001500                main
+ .text.__x86.get_pc_thunk.bx
+                0x00000000c00017c3        0x4 build/main.o
+                0x00000000c00017c3                __x86.get_pc_thunk.bx
+ .text          0x00000000c00017c7       0x61 build/init.o
+                0x00000000c00017c7                init_all
+ .text          0x00000000c0001828      0x52e build/interrupt.o
+                0x00000000c0001c0f                idt_init
+                0x00000000c0001c8c                register_handler
+                0x00000000c0001cb3                intr_enable
+                0x00000000c0001cdb                intr_disable
+                0x00000000c0001d04                intr_set_status
+                0x00000000c0001d28                intr_get_status
+ .text.__x86.get_pc_thunk.ax
+                0x00000000c0001d56        0x4 build/interrupt.o
+                0x00000000c0001d56                __x86.get_pc_thunk.ax
+ .text          0x00000000c0001d5a      0x229 build/timer.o
+                0x00000000c0001d85                frequency_set
+                0x00000000c0001e1c                intr_timer_handler
+                0x00000000c0001eab                timer_init
+                0x00000000c0001f13                ticks_to_sleep
+                0x00000000c0001f4a                mtime_sleep
+ *fill*         0x00000000c0001f83        0xd 
+ .text          0x00000000c0001f90      0xe21 build/kernel.o
+                0x00000000c0001f90                intr_exit
+                0x00000000c0001f9e                syscall_handler
+ *fill*         0x00000000c0002db1        0xf 
+ .text          0x00000000c0002dc0      0x14e build/print.o
+                0x00000000c0002dc0                put_str
+                0x00000000c0002dde                put_int
+                0x00000000c0002e41                put_char
+                0x00000000c0002ef0                set_cursor
+ *fill*         0x00000000c0002f0e        0x2 
+ .text          0x00000000c0002f10       0x15 build/switch.o
+                0x00000000c0002f10                switch_to
+ .text          0x00000000c0002f25       0xf2 build/debug.o
+                0x00000000c0002f25                panic_spin
+ .text          0x00000000c0003017      0x49c build/string.o
+                0x00000000c0003017                memset
+                0x00000000c000307f                memcpy
+                0x00000000c00030f5                memcmp
+                0x00000000c000318e                strcpy
+                0x00000000c00031f9                strlen
+                0x00000000c0003256                strcmp
+                0x00000000c00032e5                strchr
+                0x00000000c000334d                strrchr
+                0x00000000c00033c1                strcat
+                0x00000000c0003441                strchrs
+ .text          0x00000000c00034b3     0x1235 build/memory.o
+                0x00000000c00034b3                vaddr_get
+                0x00000000c00035e3                pte_ptr
+                0x00000000c000361d                pde_ptr
+                0x00000000c0003643                palloc
+                0x00000000c00036a6                page_table_add
+                0x00000000c0003785                malloc_page
+                0x00000000c000385b                get_kernel_pages
+                0x00000000c00038a5                get_user_pages
+                0x00000000c0003913                get_a_page
+                0x00000000c0003a92                addr_v2p
+                0x00000000c0003ac8                mem_pool_init
+                0x00000000c0003cf3                block_desc_init
+                0x00000000c0003d97                mem_init
+                0x00000000c0003dfd                arena2block
+                0x00000000c0003e21                block2arena
+                0x00000000c0003e38                sys_malloc
+                0x00000000c000418a                pfree
+                0x00000000c00041ff                page_table_pte_remove
+                0x00000000c000422e                vaddr_remove
+                0x00000000c00042e6                mfree_page
+                0x00000000c00044d6                sys_free
+ .text          0x00000000c00046e8      0x286 build/bitmap.o
+                0x00000000c00046e8                bitmap_init
+                0x00000000c000471b                bitmap_scan_test
+                0x00000000c0004764                bitmap_scan
+                0x00000000c00048a6                bitmap_set
+ .text          0x00000000c000496e      0x7dc build/thread.o
+                0x00000000c000496e                allocate_pid
+                0x00000000c00049c1                running_thread
+                0x00000000c00049e0                kernel_thread
+                0x00000000c0004a0c                thread_create
+                0x00000000c0004a90                init_thread
+                0x00000000c0004b97                thread_start
+                0x00000000c0004c93                make_main_thread
+                0x00000000c0004d2c                schedule
+                0x00000000c0004e5c                thread_block
+                0x00000000c0004ed4                thread_unblock
+                0x00000000c0004ff5                idle
+                0x00000000c0005016                thread_yield
+                0x00000000c00050b3                thread_init
+ .text.__x86.get_pc_thunk.dx
+                0x00000000c000514a        0x4 build/thread.o
+                0x00000000c000514a                __x86.get_pc_thunk.dx
+ .text          0x00000000c000514e      0x295 build/list.o
+                0x00000000c000514e                list_init
+                0x00000000c0005186                list_insert_before
+                0x00000000c00051da                list_push
+                0x00000000c0005202                list_append
+                0x00000000c000522a                list_remove
+                0x00000000c0005273                list_pop
+                0x00000000c00052d8                list_empty
+                0x00000000c00052fb                list_len
+                0x00000000c000533a                list_traversal
+                0x00000000c000539e                elem_find
+ .text          0x00000000c00053e3      0x314 build/sync.o
+                0x00000000c00053e3                sema_init
+                0x00000000c000541d                lock_init
+                0x00000000c0005457                sema_down
+                0x00000000c000554a                sema_up
+                0x00000000c00055c2                lock_acquire
+                0x00000000c0005648                lock_release
+ .text          0x00000000c00056f7      0x119 build/console.o
+                0x00000000c00056f7                console_init
+                0x00000000c0005722                console_acquire
+                0x00000000c000574d                console_release
+                0x00000000c0005778                console_put_str
+                0x00000000c00057a8                console_put_int
+                0x00000000c00057d8                console_put_char
+ .text          0x00000000c0005810      0x2fc build/keyboard.o
+                0x00000000c0005837                keyboard_init
+                0x00000000c0005899                intr_keyboard_handler
+ .text          0x00000000c0005b0c      0x374 build/ioqueue.o
+                0x00000000c0005b0c                init_ioqueue
+                0x00000000c0005b60                next_pos
+                0x00000000c0005b78                ioq_full
+                0x00000000c0005bd8                ioq_empty
+                0x00000000c0005c2c                ioq_wait
+                0x00000000c0005c89                wakeup
+                0x00000000c0005ce3                ioq_getchar
+                0x00000000c0005db0                ioq_putchar
+ .text          0x00000000c0005e80      0x1b2 build/tss.o
+                0x00000000c0005e80                updata_tss_esp
+                0x00000000c0005e9f                make_gdt_desc
+                0x00000000c0005f11                tss_init
+ .text          0x00000000c0006032      0x3aa build/process.o
+                0x00000000c0006032                start_process
+                0x00000000c0006139                page_dir_activate
+                0x00000000c000617e                process_activate
+                0x00000000c00061bc                create_page_dir
+                0x00000000c0006245                create_user_vaddr_bitmap
+                0x00000000c000629e                process_execute
+ .text          0x00000000c00063dc       0x8e build/syscall-init.o
+                0x00000000c00063dc                sys_getpid
+                0x00000000c00063fe                syscall_init
+ .text          0x00000000c000646a       0x99 build/syscall.o
+                0x00000000c000646a                getpid
+                0x00000000c0006489                write
+                0x00000000c00064b5                malloc
+                0x00000000c00064dd                free
+ .text          0x00000000c0006503      0x2e0 build/stdio.o
+                0x00000000c0006503                itoa
+                0x00000000c0006594                vsprintf
+                0x00000000c0006721                printf
+                0x00000000c00067a9                sprintf
+ .text          0x00000000c00067e3       0x74 build/stdio-kernel.o
+                0x00000000c00067e3                printk
+ .text          0x00000000c0006857      0xf6e build/ide.o
+                0x00000000c0006927                select_disk
+                0x00000000c000696b                select_sector
+                0x00000000c0006a7b                cmd_out
+                0x00000000c0006ab9                read_from_sector
+                0x00000000c0006b0c                write2sector
+                0x00000000c0006b5f                busy_wait
+                0x00000000c0006bdd                ide_read
+                0x00000000c0006d6c                ide_write
+                0x00000000c0006f01                intr_hd_handler
+                0x00000000c0006fd9                swap_pairs_bytes
+                0x00000000c0007031                partition_scan
+                0x00000000c000730d                partition_info
+                0x00000000c0007356                identify_disk
+                0x00000000c0007561                ide_init
+ .text          0x00000000c00077c5     0x2203 build/fs.o
+                0x00000000c00077c5                partition_format
+                0x00000000c0007c2c                mount_partition
+                0x00000000c0007e3d                path_parse
+                0x00000000c0007ea6                path_depth_cnt
+                0x00000000c0007f46                search_file
+                0x00000000c00081ed                filesys_init
+                0x00000000c00083ea                fd_local2global
+                0x00000000c000844a                sys_close
+                0x00000000c00084b9                sys_write
+                0x00000000c00085c1                sys_read
+                0x00000000c0008657                sys_lseek
+                0x00000000c0008761                sys_unlink
+                0x00000000c00089bb                sys_open
+                0x00000000c0008c28                sys_mkdir
+                0x00000000c0009046                sys_opendir
+                0x00000000c0009176                sys_closedir
+                0x00000000c00091b3                sys_readdir
+                0x00000000c0009200                sys_rewinddir
+                0x00000000c000921a                sys_rmdir
+                0x00000000c0009348                get_parent_dir_inode_nr
+                0x00000000c000942a                get_child_dir_name
+                0x00000000c00095e3                sys_getcwd
+                0x00000000c00097f2                sys_chdir
+                0x00000000c000988d                sys_stat
+ .text          0x00000000c00099c8      0x799 build/inode.o
+                0x00000000c00099c8                inode_locate
+                0x00000000c0009a78                inode_sync
+                0x00000000c0009bb4                inode_open
+                0x00000000c0009d09                inode_close
+                0x00000000c0009d82                inode_init
+                0x00000000c0009de2                inode_delete
+                0x00000000c0009f0f                inode_release
+ .text          0x00000000c000a161     0x139b build/file.o
+                0x00000000c000a161                get_free_slot_in_global
+                0x00000000c000a1cc                pcb_fd_install
+                0x00000000c000a24a                inode_bitmap_alloc
+                0x00000000c000a2a0                block_bitmap_alloc
+                0x00000000c000a301                bitmap_sync
+                0x00000000c000a39a                file_create
+                0x00000000c000a69d                file_open
+                0x00000000c000a7db                file_close
+                0x00000000c000a82e                file_read
+                0x00000000c000ac3f                file_write
+ .text          0x00000000c000b4fc      0xf84 build/dir.o
+                0x00000000c000b4fc                open_root_dir
+                0x00000000c000b53c                dir_open
+                0x00000000c000b589                search_dir_entry
+                0x00000000c000b770                dir_close
+                0x00000000c000b7b4                create_dir_entry
+                0x00000000c000b838                sync_dir_entry
+                0x00000000c000bc77                delete_dir_entry
+                0x00000000c000c137                dir_read
+                0x00000000c000c343                dir_is_empty
+                0x00000000c000c3a0                dir_remove
+ *(.gnu.warning)
+
+.fini
+ *(SORT_NONE(.fini))
+                [!provide]                        PROVIDE (__etext = .)
+                [!provide]                        PROVIDE (_etext = .)
+                [!provide]                        PROVIDE (etext = .)
+                0x00000000c000d000                . = ALIGN (CONSTANT (MAXPAGESIZE))
+                0x00000000c000d000                . = SEGMENT_START ("rodata-segment", (ALIGN (CONSTANT (MAXPAGESIZE)) + (. & (CONSTANT (MAXPAGESIZE) - 0x1))))
+
+.rodata         0x00000000c000d000     0x233b
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ .rodata        0x00000000c000d000      0x256 build/main.o
+ .rodata        0x00000000c000d256        0xa build/init.o
+ .rodata        0x00000000c000d260      0x2e9 build/interrupt.o
+ *fill*         0x00000000c000d549        0x3 
+ .rodata        0x00000000c000d54c       0x6f build/timer.o
+ *fill*         0x00000000c000d5bb        0x1 
+ .rodata        0x00000000c000d5bc       0x64 build/debug.o
+ .rodata        0x00000000c000d620       0xe0 build/string.o
+ .rodata        0x00000000c000d700      0x3b1 build/memory.o
+ *fill*         0x00000000c000dab1        0x3 
+ .rodata        0x00000000c000dab4       0x6b build/bitmap.o
+ *fill*         0x00000000c000db1f        0x1 
+ .rodata        0x00000000c000db20      0x2b5 build/thread.o
+ *fill*         0x00000000c000ddd5        0x3 
+ .rodata        0x00000000c000ddd8       0x3d build/list.o
+ *fill*         0x00000000c000de15        0x3 
+ .rodata        0x00000000c000de18      0x109 build/sync.o
+ .rodata        0x00000000c000df21       0x36 build/keyboard.o
+ *fill*         0x00000000c000df57        0x1 
+ .rodata        0x00000000c000df58       0xa8 build/ioqueue.o
+ .rodata        0x00000000c000e000       0x27 build/tss.o
+ *fill*         0x00000000c000e027        0x1 
+ .rodata        0x00000000c000e028       0xb8 build/process.o
+ .rodata        0x00000000c000e0e0       0x27 build/syscall-init.o
+ *fill*         0x00000000c000e107        0x1 
+ .rodata        0x00000000c000e108      0x209 build/ide.o
+ *fill*         0x00000000c000e311        0x3 
+ .rodata        0x00000000c000e314      0x8ff build/fs.o
+ *fill*         0x00000000c000ec13        0x1 
+ .rodata        0x00000000c000ec14       0xc2 build/inode.o
+ *fill*         0x00000000c000ecd6        0x2 
+ .rodata        0x00000000c000ecd8      0x437 build/file.o
+ *fill*         0x00000000c000f10f        0x1 
+ .rodata        0x00000000c000f110      0x22b build/dir.o
+
+.rodata1
+ *(.rodata1)
+
+.eh_frame_hdr
+ *(.eh_frame_hdr)
+ *(.eh_frame_entry .eh_frame_entry.*)
+
+.eh_frame       0x00000000c000f33c     0x1b18
+ *(.eh_frame)
+ .eh_frame      0x00000000c000f33c       0x54 build/main.o
+ .eh_frame      0x00000000c000f390       0x24 build/init.o
+                                         0x50 (松开之前的大小)
+ .eh_frame      0x00000000c000f3b4      0x1ac build/interrupt.o
+                                        0x1d8 (松开之前的大小)
+ .eh_frame      0x00000000c000f560       0xd8 build/timer.o
+                                        0x118 (松开之前的大小)
+ .eh_frame      0x00000000c000f638       0x1c build/debug.o
+                                         0x48 (松开之前的大小)
+ .eh_frame      0x00000000c000f654      0x168 build/string.o
+                                        0x194 (松开之前的大小)
+ .eh_frame      0x00000000c000f7bc      0x2dc build/memory.o
+                                        0x31c (松开之前的大小)
+ .eh_frame      0x00000000c000fa98       0x90 build/bitmap.o
+                                         0xbc (松开之前的大小)
+ .eh_frame      0x00000000c000fb28      0x1d8 build/thread.o
+                                        0x218 (松开之前的大小)
+ .eh_frame      0x00000000c000fd00      0x14c build/list.o
+                                        0x18c (松开之前的大小)
+ .eh_frame      0x00000000c000fe4c       0xdc build/sync.o
+                                        0x11c (松开之前的大小)
+ .eh_frame      0x00000000c000ff28       0xd8 build/console.o
+                                        0x118 (松开之前的大小)
+ .eh_frame      0x00000000c0010000       0x68 build/keyboard.o
+                                         0xa8 (松开之前的大小)
+ .eh_frame      0x00000000c0010068      0x11c build/ioqueue.o
+                                        0x15c (松开之前的大小)
+ .eh_frame      0x00000000c0010184       0x6c build/tss.o
+                                         0xac (松开之前的大小)
+ .eh_frame      0x00000000c00101f0       0xd8 build/process.o
+                                        0x118 (松开之前的大小)
+ .eh_frame      0x00000000c00102c8       0x48 build/syscall-init.o
+                                         0x88 (松开之前的大小)
+ .eh_frame      0x00000000c0010310       0x8c build/syscall.o
+                                         0xb8 (松开之前的大小)
+ .eh_frame      0x00000000c001039c       0x90 build/stdio.o
+                                         0xd0 (松开之前的大小)
+ .eh_frame      0x00000000c001042c       0x28 build/stdio-kernel.o
+                                         0x54 (松开之前的大小)
+ .eh_frame      0x00000000c0010454      0x27c build/ide.o
+                                        0x2bc (松开之前的大小)
+ .eh_frame      0x00000000c00106d0      0x38c build/fs.o
+                                        0x3cc (松开之前的大小)
+ .eh_frame      0x00000000c0010a5c      0x100 build/inode.o
+                                        0x140 (松开之前的大小)
+ .eh_frame      0x00000000c0010b5c      0x178 build/file.o
+                                        0x1cc (松开之前的大小)
+ .eh_frame      0x00000000c0010cd4      0x180 build/dir.o
+                                        0x1c0 (松开之前的大小)
+ *(.eh_frame.*)
+
+.gcc_except_table
+ *(.gcc_except_table .gcc_except_table.*)
+
+.gnu_extab
+ *(.gnu_extab*)
+
+.exception_ranges
+ *(.exception_ranges*)
+                0x00000000c0012000                . = DATA_SEGMENT_ALIGN (CONSTANT (MAXPAGESIZE), CONSTANT (COMMONPAGESIZE))
+
+.eh_frame
+ *(.eh_frame)
+ *(.eh_frame.*)
+
+.gnu_extab
+ *(.gnu_extab)
+
+.gcc_except_table
+ *(.gcc_except_table .gcc_except_table.*)
+
+.exception_ranges
+ *(.exception_ranges*)
+
+.tdata          0x00000000c0012000        0x0
+                [!provide]                        PROVIDE (__tdata_start = .)
+ *(.tdata .tdata.* .gnu.linkonce.td.*)
+
+.tbss
+ *(.tbss .tbss.* .gnu.linkonce.tb.*)
+ *(.tcommon)
+
+.preinit_array  0x00000000c0012000        0x0
+                [!provide]                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end = .)
+
+.init_array     0x00000000c0012000        0x0
+                [!provide]                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.init_array.*) SORT_BY_INIT_PRIORITY(.ctors.*))
+ *(.init_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .ctors)
+                [!provide]                        PROVIDE (__init_array_end = .)
+
+.fini_array     0x00000000c0012000        0x0
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.fini_array.*) SORT_BY_INIT_PRIORITY(.dtors.*))
+ *(.fini_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .dtors)
+                [!provide]                        PROVIDE (__fini_array_end = .)
+
+.ctors
+ *crtbegin.o(.ctors)
+ *crtbegin?.o(.ctors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+
+.dtors
+ *crtbegin.o(.dtors)
+ *crtbegin?.o(.dtors)
+ *(EXCLUDE_FILE(*crtend?.o *crtend.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *(.dtors)
+
+.jcr
+ *(.jcr)
+
+.data.rel.ro
+ *(.data.rel.ro.local* .gnu.linkonce.d.rel.ro.local.*)
+ *(.data.rel.ro .data.rel.ro.* .gnu.linkonce.d.rel.ro.*)
+
+.dynamic
+ *(.dynamic)
+
+.got            0x00000000c0012000        0x0
+ *(.got)
+ .got           0x00000000c0012000        0x0 build/main.o
+ *(.igot)
+                0x00000000c0012ff4                . = DATA_SEGMENT_RELRO_END (., (SIZEOF (.got.plt) >= 0xc)?0xc:0x0)
+
+.got.plt        0x00000000c0012000        0xc
+ *(.got.plt)
+ .got.plt       0x00000000c0012000        0xc build/main.o
+                0x00000000c0012000                _GLOBAL_OFFSET_TABLE_
+ *(.igot.plt)
+ .igot.plt      0x00000000c001200c        0x0 build/main.o
+
+.data           0x00000000c0012020      0x296
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data          0x00000000c0012020        0x0 build/main.o
+ .data          0x00000000c0012020        0x0 build/init.o
+ .data          0x00000000c0012020        0x0 build/interrupt.o
+ .data          0x00000000c0012020        0x0 build/timer.o
+ .data          0x00000000c0012020      0x200 build/kernel.o
+                0x00000000c0012020                intr_entry_table
+ .data          0x00000000c0012220        0x8 build/print.o
+ .data          0x00000000c0012228        0x0 build/debug.o
+ .data          0x00000000c0012228        0x0 build/string.o
+ .data          0x00000000c0012228        0x0 build/memory.o
+ .data          0x00000000c0012228        0x0 build/bitmap.o
+ .data          0x00000000c0012228        0x0 build/thread.o
+ .data          0x00000000c0012228        0x0 build/list.o
+ .data          0x00000000c0012228        0x0 build/sync.o
+ .data          0x00000000c0012228        0x0 build/console.o
+ *fill*         0x00000000c0012228       0x18 
+ .data          0x00000000c0012240       0x76 build/keyboard.o
+ .data          0x00000000c00122b6        0x0 build/ioqueue.o
+ .data          0x00000000c00122b6        0x0 build/tss.o
+ .data          0x00000000c00122b6        0x0 build/process.o
+ .data          0x00000000c00122b6        0x0 build/syscall-init.o
+ .data          0x00000000c00122b6        0x0 build/syscall.o
+ .data          0x00000000c00122b6        0x0 build/stdio.o
+ .data          0x00000000c00122b6        0x0 build/stdio-kernel.o
+ .data          0x00000000c00122b6        0x0 build/ide.o
+ .data          0x00000000c00122b6        0x0 build/fs.o
+ .data          0x00000000c00122b6        0x0 build/inode.o
+ .data          0x00000000c00122b6        0x0 build/file.o
+ .data          0x00000000c00122b6        0x0 build/dir.o
+
+.data1
+ *(.data1)
+                0x00000000c00122b6                _edata = .
+                [!provide]                        PROVIDE (edata = .)
+                0x00000000c00122b6                . = .
+                0x00000000c00122b6                __bss_start = .
+
+.bss            0x00000000c00122c0     0x1c08
+ *(.dynbss)
+ *(.bss .bss.* .gnu.linkonce.b.*)
+ .bss           0x00000000c00122c0        0x0 build/main.o
+ .bss           0x00000000c00122c0        0x0 build/init.o
+ .bss           0x00000000c00122c0      0x848 build/interrupt.o
+                0x00000000c00122c0                intr_name
+                0x00000000c00124e0                idt_table
+ .bss           0x00000000c0012b08        0x4 build/timer.o
+                0x00000000c0012b08                ticks
+ .bss           0x00000000c0012b0c        0x0 build/debug.o
+ .bss           0x00000000c0012b0c        0x0 build/string.o
+ *fill*         0x00000000c0012b0c       0x14 
+ .bss           0x00000000c0012b20      0x138 build/memory.o
+                0x00000000c0012b20                k_block_descs
+                0x00000000c0012be0                kernel_pool
+                0x00000000c0012c20                user_pool
+                0x00000000c0012c4c                kernel_vaddr
+ .bss           0x00000000c0012c58        0x0 build/bitmap.o
+ .bss           0x00000000c0012c58       0x46 build/thread.o
+                0x00000000c0012c58                main_thread
+                0x00000000c0012c5c                idle_thread
+                0x00000000c0012c60                thread_ready_list
+                0x00000000c0012c70                thread_all_list
+                0x00000000c0012c80                pid_lock
+ .bss           0x00000000c0012c9e        0x0 build/list.o
+ .bss           0x00000000c0012c9e        0x0 build/sync.o
+ *fill*         0x00000000c0012c9e        0x2 
+ .bss           0x00000000c0012ca0       0x1c build/console.o
+                0x00000000c0012ca0                console_lock
+ *fill*         0x00000000c0012cbc        0x4 
+ .bss           0x00000000c0012cc0       0x80 build/keyboard.o
+                0x00000000c0012cc0                ioqueue
+                0x00000000c0012d2c                ctrl_status
+                0x00000000c0012d30                shift_status
+                0x00000000c0012d34                alt_status
+                0x00000000c0012d38                caps_lock_status
+                0x00000000c0012d3c                ext_scancode
+ .bss           0x00000000c0012d40        0x0 build/ioqueue.o
+ .bss           0x00000000c0012d40       0x6c build/tss.o
+                0x00000000c0012d40                tss
+ .bss           0x00000000c0012dac        0x0 build/process.o
+ *fill*         0x00000000c0012dac       0x14 
+ .bss           0x00000000c0012dc0       0x80 build/syscall-init.o
+                0x00000000c0012dc0                syscall_table
+ .bss           0x00000000c0012e40        0x0 build/syscall.o
+ .bss           0x00000000c0012e40        0x0 build/stdio.o
+ .bss           0x00000000c0012e40        0x0 build/stdio-kernel.o
+ .bss           0x00000000c0012e40      0xcf8 build/ide.o
+                0x00000000c0012e40                channel_cnt
+                0x00000000c0012e60                channels
+                0x00000000c0013b20                ext_lba_base
+                0x00000000c0013b24                p_no
+                0x00000000c0013b25                l_no
+                0x00000000c0013b28                partition_list
+ .bss           0x00000000c0013b38        0x4 build/fs.o
+                0x00000000c0013b38                cur_part
+ .bss           0x00000000c0013b3c        0x0 build/inode.o
+ *fill*         0x00000000c0013b3c        0x4 
+ .bss           0x00000000c0013b40      0x180 build/file.o
+                0x00000000c0013b40                file_table
+ .bss           0x00000000c0013cc0      0x208 build/dir.o
+                0x00000000c0013cc0                root_dir
+ *(COMMON)
+                0x00000000c0013ec8                . = ALIGN ((. != 0x0)?0x4:0x1)
+                0x00000000c0013ec8                . = ALIGN (0x4)
+                0x00000000c0013ec8                . = SEGMENT_START ("ldata-segment", .)
+                0x00000000c0013ec8                . = ALIGN (0x4)
+                0x00000000c0013ec8                _end = .
+                [!provide]                        PROVIDE (end = .)
+                0x00000000c0013ec8                . = DATA_SEGMENT_END (.)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000       0x2b
+ *(.comment)
+ .comment       0x0000000000000000       0x2b build/main.o
+                                         0x2c (松开之前的大小)
+ .comment       0x000000000000002b       0x2c build/init.o
+ .comment       0x000000000000002b       0x2c build/interrupt.o
+ .comment       0x000000000000002b       0x2c build/timer.o
+ .comment       0x000000000000002b       0x2c build/debug.o
+ .comment       0x000000000000002b       0x2c build/string.o
+ .comment       0x000000000000002b       0x2c build/memory.o
+ .comment       0x000000000000002b       0x2c build/bitmap.o
+ .comment       0x000000000000002b       0x2c build/thread.o
+ .comment       0x000000000000002b       0x2c build/list.o
+ .comment       0x000000000000002b       0x2c build/sync.o
+ .comment       0x000000000000002b       0x2c build/console.o
+ .comment       0x000000000000002b       0x2c build/keyboard.o
+ .comment       0x000000000000002b       0x2c build/ioqueue.o
+ .comment       0x000000000000002b       0x2c build/tss.o
+ .comment       0x000000000000002b       0x2c build/process.o
+ .comment       0x000000000000002b       0x2c build/syscall-init.o
+ .comment       0x000000000000002b       0x2c build/syscall.o
+ .comment       0x000000000000002b       0x2c build/stdio.o
+ .comment       0x000000000000002b       0x2c build/stdio-kernel.o
+ .comment       0x000000000000002b       0x2c build/ide.o
+ .comment       0x000000000000002b       0x2c build/fs.o
+ .comment       0x000000000000002b       0x2c build/inode.o
+ .comment       0x000000000000002b       0x2c build/file.o
+ .comment       0x000000000000002b       0x2c build/dir.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes .gnu.build.attributes.*)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges
+ *(.debug_aranges)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info
+ *(.debug_info .gnu.linkonce.wi.*)
+
+.debug_abbrev
+ *(.debug_abbrev)
+
+.debug_line
+ *(.debug_line .debug_line.* .debug_line_end)
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str
+ *(.debug_str)
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+ *(.debug_line_str)
+
+.debug_loclists
+ *(.debug_loclists)
+
+.debug_macro
+ *(.debug_macro)
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+ *(.debug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+
+.gnu.attributes
+ *(.gnu.attributes)
+
+/DISCARD/
+ *(.note.GNU-stack)
+ *(.gnu_debuglink)
+ *(.gnu.lto_*)
+OUTPUT(build/kernel.bin elf32-i386)
